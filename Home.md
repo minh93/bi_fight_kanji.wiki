@@ -36,4 +36,5 @@ Fight Kanji　ようこそ！
 　　+ メールの変更。
 
 　　+ パスワードのリセット。
-
+#Database 設計
+[Link](https://github.com/minh93/bi_fight_kanji/wiki/%E3%83%87%E3%83%BC%E3%82%BF%E3%83%99%E3%83%BC%E3%82%B9%E5%AE%9A%E7%BE%A9)
